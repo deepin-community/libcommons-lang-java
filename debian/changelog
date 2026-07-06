@@ -1,3 +1,20 @@
+libcommons-lang-java (2.6-10+deb13u1) trixie; urgency=medium
+
+  * Team upload.
+  * d/patches/CVE-2025-48924.patch: Add patch to fix CVE-2025-48924.
+    - Fix an uncontrolled recursion vulnerability (closes: 1109126).
+
+ -- Daniel Leidert <dleidert@debian.org>  Sun, 31 Aug 2025 19:27:35 +0200
+
+libcommons-lang-java (2.6-10) unstable; urgency=medium
+
+  * Fixed the build failure with Java 17 (Closes: #1011120)
+  * No longer append on debian/.mh_clean during the build (Closes: #985648)
+  * Standards-Version updated to 4.6.1
+  * Switch to debhelper level 13
+
+ -- Emmanuel Bourg <ebourg@apache.org>  Mon, 23 May 2022 11:24:24 +0200
+
 libcommons-lang-java (2.6-9) unstable; urgency=medium
 
   * No longer install the javadoc jar in the doc package
