@@ -1,1 +1,3 @@
 01-source-encoding.patch
+02-java17-compatibility.patch
+CVE-2025-48924.patch
